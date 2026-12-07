@@ -10,7 +10,7 @@ Me gusta construir software mantenible, entender cómo funcionan las herramienta
 
 - Actualmente lidero y gestiono el desarrollo del sistema web de Recursos Humanos durante mi práctica profesional, a cargo de la arquitectura, revisiones de PRs, control de versiones y entregas a producción.
 - Trabajo en desarrollo full-stack con Astro, TypeScript, React, Tailwind CSS, PHP y Python, conectando aplicaciones web con bases de datos relacionales y despliegue en la nube.
-- Uso Linux a diario (Arch y Hyprland) y administro un homelab en Debian con Docker, respaldos automáticos y túneles de Cloudflare.
+- Uso Linux a diario (Arch, Hyprland y Zsh) y administro un homelab en Debian con Docker, respaldos automáticos y túneles de Cloudflare.
 - Diseño y opero flujos de desarrollo asistidos por agentes de IA para acelerar entregas sin perder control técnico ni calidad.
 
 ---
@@ -24,7 +24,7 @@ Líder y gestor de software del área de Recursos Humanos. Evolución y mantenim
 Plataforma web de búsqueda y comparación de precios de alimentos sin gluten en supermercados chilenos (Lider, Jumbo y Tottus). Lideré la arquitectura web full-stack y el diseño de interfaz con Astro (SSR), TypeScript, React, Tailwind CSS v4, Supabase (PostgreSQL y RLS), scraping en Python y despliegue en Cloudflare Workers.
 
 ### Homelab y entorno Linux
-Servidor personal sin entorno gráfico sobre Debian 13 y Docker para alojar servicios propios, respaldos diarios automatizados y exposición segura con Cloudflare Tunnel, junto con configuración y utilidades propias en Arch Linux y Hyprland.
+Servidor personal sin entorno gráfico sobre Debian 13 y Docker para alojar servicios propios, respaldos diarios automatizados y exposición segura con Cloudflare Tunnel, junto con configuración y utilidades propias en Arch Linux, Hyprland y Zsh.
 
 ---
 
@@ -43,31 +43,42 @@ Parte importante de mi trabajo reciente consiste en configurar, personalizar y g
 ### Lenguajes
 
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cphp%2Chtml%2Ccss%2Cbash&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cphp%2Chtml%2Ccss%2Cbash&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cphp%2Chtml%2Ccss%2Cbash&theme=light" alt="Lenguajes: Python, TypeScript, JavaScript, PHP, HTML, CSS y Bash" />
-  </picture>
+  <img src="./assets/badges/grafito/python.svg" alt="Python" />
+  <img src="./assets/badges/grafito/typescript.svg" alt="TypeScript" />
+  <img src="./assets/badges/grafito/javascript.svg" alt="JavaScript" />
+  <img src="./assets/badges/grafito/php.svg" alt="PHP" />
+  <img src="./assets/badges/grafito/html5.svg" alt="HTML5" />
+  <img src="./assets/badges/grafito/css.svg" alt="CSS" />
+  <img src="./assets/badges/grafito/zsh.svg" alt="Zsh" />
 </p>
 
 ### Frameworks y librerías
 
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=astro%2Creact%2Ctailwind%2Cdjango%2Cnodejs%2Cbootstrap&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=astro%2Creact%2Ctailwind%2Cdjango%2Cnodejs%2Cbootstrap&theme=light" />
-    <img src="https://skillicons.dev/icons?i=astro%2Creact%2Ctailwind%2Cdjango%2Cnodejs%2Cbootstrap&theme=light" alt="Frameworks y librerías: Astro, React, Tailwind CSS, Django, Node.js y Bootstrap" />
-  </picture>
+  <img src="./assets/badges/grafito/astro.svg" alt="Astro" />
+  <img src="./assets/badges/grafito/react.svg" alt="React" />
+  <img src="./assets/badges/grafito/tailwindcss.svg" alt="Tailwind CSS" />
+  <img src="./assets/badges/grafito/django.svg" alt="Django" />
+  <img src="./assets/badges/grafito/nodejs.svg" alt="Node.js" />
+  <img src="./assets/badges/grafito/bootstrap.svg" alt="Bootstrap" />
 </p>
 
 ### Infraestructura, bases de datos y herramientas
 
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cdocker%2Cgit%2Cgithub%2Cmysql%2Cpostgres%2Csupabase%2Csqlite%2Ccloudflare%2Cpostman&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux%2Cdocker%2Cgit%2Cgithub%2Cmysql%2Cpostgres%2Csupabase%2Csqlite%2Ccloudflare%2Cpostman&theme=light" />
-    <img src="https://skillicons.dev/icons?i=linux%2Cdocker%2Cgit%2Cgithub%2Cmysql%2Cpostgres%2Csupabase%2Csqlite%2Ccloudflare%2Cpostman&theme=light" alt="Herramientas: Linux, Docker, Git, GitHub, MySQL, PostgreSQL, Supabase, SQLite, Cloudflare y Postman" />
-  </picture>
+  <img src="./assets/badges/grafito/archlinux.svg" alt="Arch Linux" />
+  <img src="./assets/badges/grafito/hyprland.svg" alt="Hyprland" />
+  <img src="./assets/badges/grafito/debian.svg" alt="Debian" />
+  <img src="./assets/badges/grafito/docker.svg" alt="Docker" />
+  <img src="./assets/badges/grafito/git.svg" alt="Git" />
+  <img src="./assets/badges/grafito/github.svg" alt="GitHub" />
+  <img src="./assets/badges/grafito/mariadb.svg" alt="MariaDB" />
+  <img src="./assets/badges/grafito/mysql.svg" alt="MySQL" />
+  <img src="./assets/badges/grafito/postgresql.svg" alt="PostgreSQL" />
+  <img src="./assets/badges/grafito/supabase.svg" alt="Supabase" />
+  <img src="./assets/badges/grafito/sqlite.svg" alt="SQLite" />
+  <img src="./assets/badges/grafito/cloudflare.svg" alt="Cloudflare" />
+  <img src="./assets/badges/grafito/postman.svg" alt="Postman" />
 </p>
 
 ---
@@ -84,13 +95,13 @@ Cuando tengas listos tu LinkedIn, portafolio o correo público:
 
 <p align="left">
   <a href="https://www.linkedin.com/in/TU-USUARIO/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="./assets/badges/grafito/linkedin.svg" alt="LinkedIn" />
   </a>
   <a href="https://portafolio.200369.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-18181B?style=for-the-badge" alt="Portafolio" />
+    <img src="./assets/badges/grafito/portafolio.svg" alt="Portafolio" />
   </a>
   <a href="mailto:tu-correo@ejemplo.com">
-    <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" />
+    <img src="./assets/badges/grafito/correo.svg" alt="Correo" />
   </a>
 </p>
 -->
