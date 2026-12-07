@@ -1,7 +1,6 @@
 # Hola, soy Iván 👋
 
-Estudiante de Ingeniería en Informática en Chile, enfocado en desarrollo web full-stack, sistemas en producción e infraestructura sobre Linux.
-
+Estudiante de Ingeniería en Informática en Chile, enfocado en desarrollo web full-stack y sistemas en producción e infraestructura.
 Me gusta construir software mantenible, entender cómo funcionan las herramientas por debajo y llevar ideas concretas desde el código hasta producción.
 
 ---
