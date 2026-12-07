@@ -44,9 +44,9 @@ Parte importante de mi trabajo reciente consiste en configurar, personalizar y g
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,php,html,css,bash&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,php,html,css,bash&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,php,html,css,bash&theme=light" alt="Lenguajes: Python, TypeScript, JavaScript, PHP, HTML, CSS y Bash" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cphp%2Chtml%2Ccss%2Cbash&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cphp%2Chtml%2Ccss%2Cbash&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cphp%2Chtml%2Ccss%2Cbash&theme=light" alt="Lenguajes: Python, TypeScript, JavaScript, PHP, HTML, CSS y Bash" />
   </picture>
 </p>
 
@@ -54,9 +54,9 @@ Parte importante de mi trabajo reciente consiste en configurar, personalizar y g
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=astro,react,tailwind,django,nodejs,bootstrap&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=astro,react,tailwind,django,nodejs,bootstrap&theme=light" />
-    <img src="https://skillicons.dev/icons?i=astro,react,tailwind,django,nodejs,bootstrap&theme=light" alt="Frameworks y librerías: Astro, React, Tailwind CSS, Django, Node.js y Bootstrap" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=astro%2Creact%2Ctailwind%2Cdjango%2Cnodejs%2Cbootstrap&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=astro%2Creact%2Ctailwind%2Cdjango%2Cnodejs%2Cbootstrap&theme=light" />
+    <img src="https://skillicons.dev/icons?i=astro%2Creact%2Ctailwind%2Cdjango%2Cnodejs%2Cbootstrap&theme=light" alt="Frameworks y librerías: Astro, React, Tailwind CSS, Django, Node.js y Bootstrap" />
   </picture>
 </p>
 
@@ -64,9 +64,9 @@ Parte importante de mi trabajo reciente consiste en configurar, personalizar y g
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,docker,git,github,mysql,postgres,supabase,sqlite,cloudflare,postman&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux,docker,git,github,mysql,postgres,supabase,sqlite,cloudflare,postman&theme=light" />
-    <img src="https://skillicons.dev/icons?i=linux,docker,git,github,mysql,postgres,supabase,sqlite,cloudflare,postman&theme=light" alt="Herramientas: Linux, Docker, Git, GitHub, MySQL, PostgreSQL, Supabase, SQLite, Cloudflare y Postman" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cdocker%2Cgit%2Cgithub%2Cmysql%2Cpostgres%2Csupabase%2Csqlite%2Ccloudflare%2Cpostman&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux%2Cdocker%2Cgit%2Cgithub%2Cmysql%2Cpostgres%2Csupabase%2Csqlite%2Ccloudflare%2Cpostman&theme=light" />
+    <img src="https://skillicons.dev/icons?i=linux%2Cdocker%2Cgit%2Cgithub%2Cmysql%2Cpostgres%2Csupabase%2Csqlite%2Ccloudflare%2Cpostman&theme=light" alt="Herramientas: Linux, Docker, Git, GitHub, MySQL, PostgreSQL, Supabase, SQLite, Cloudflare y Postman" />
   </picture>
 </p>
 
