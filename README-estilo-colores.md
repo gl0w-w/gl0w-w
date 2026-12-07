@@ -1,6 +1,6 @@
 # Hola, soy Iván 👋
 
-Estudiante de Ingeniería en Informática en Chile, enfocado en desarrollo web full-stack, sistemas en producción e infraestructura sobre Linux.
+Estudiante de Ingeniería en Informática en Chile, enfocado en desarrollo web full-stack y sistemas en producción e infraestructura.
 
 Me gusta construir software mantenible, entender cómo funcionan las herramientas por debajo y llevar ideas concretas desde el código hasta producción.
 
@@ -31,6 +31,11 @@ Servidor personal sin entorno gráfico sobre Debian 13 y Docker para alojar serv
 ## Flujo de trabajo con agentes de IA
 
 Parte importante de mi trabajo reciente consiste en configurar, personalizar y gestionar agentes de programación en terminal e IDE:
+
+<p align="left">
+  <img src="./assets/badges/colores/claude.svg" alt="Claude" />
+  <img src="./assets/badges/colores/antigravity.svg" alt="Antigravity" />
+</p>
 
 - Trabajo práctico con distintos agentes y modelos como Claude (Claude Code), Antigravity y Qwen, evaluando cuál conviene según la complejidad de cada tarea.
 - Diseño de contexto por repositorio mediante reglas (`AGENTS.md`), skills reutilizables, flujo estructurado por etapas y conexión con servidores MCP (GitHub, Cloudflare, Playwright, entre otros).
